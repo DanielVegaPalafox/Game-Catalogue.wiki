@@ -13,4 +13,12 @@ The only thing you need is a web browser and the code installed as it is in the 
 
 ### Code Example
 ![Img1](https://user-images.githubusercontent.com/89215465/138631061-206be921-f9b3-4298-9bcc-0e08f639395c.PNG)
+This connection.php code links the rest of the code to the database server
+
 ![Img2](https://user-images.githubusercontent.com/89215465/138631066-cd054bd7-ddd4-441d-bb9c-46877fc9cb1d.PNG)
+This insertGame.php code creates a new element in the Game table in the database
+
+### Installation Instructions
+Install the code onto your computer, and create a phpMyAdmin account. Create a database to use. Input your username,
+password, and database name into the “connection.php” file. You can now use “mainPage.html” on your web browser to
+utilize the game catalogue.
