@@ -24,3 +24,19 @@ This insertGame.php code creates a new element in the Game table in the database
 Install the code onto your computer, and create a phpMyAdmin account. Create a database to use. Input your username,
 password, and database name into the “connection.php” file. You can now use “mainPage.html” on your web browser to
 utilize the game catalogue.
+
+### Example
+![Img3](https://user-images.githubusercontent.com/89215465/138631071-a075cb32-f4d5-4ee3-a60f-9824fad4c553.PNG)
+
+This code example uses SQL queries to create a new developer element into the developer table.
+
+### FAQ
+
+### Support
+Email: vegapalafoxd@appstate.edu
+
+### How to Contribute
+Email your suggestions to me (don’t actually)
+
+### Licensing
+Licensing is not available at this time
