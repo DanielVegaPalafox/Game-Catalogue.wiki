@@ -1,1 +1,2 @@
-Welcome to the Game-Catalogue wiki!
+# Game Catalogue Documentation
+## Daniel Vega-Palafox
