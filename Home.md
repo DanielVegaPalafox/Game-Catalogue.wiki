@@ -31,6 +31,12 @@ utilize the game catalogue.
 This code example uses SQL queries to create a new developer element into the developer table.
 
 ### FAQ
+Q: Is there any other way to access my database?
+A: You can go into https://www.phpmyadmin.net/ to manually edit entries or tables
+
+Q: Can this code be used for multiple databases?
+A: Yes, but you will need the database to have the specific names for tables, elements, and the database be the same
+in both the new database and the code, you can modify either.
 
 ### Support
 Email: vegapalafoxd@appstate.edu
